@@ -1,1 +1,21 @@
 print("**** BATTAGLIA NAVALE v 0.1 ****")
+
+# Init delle variabili
+DIM_GRIGLIA = 5
+NAVI_TOTALI = 3 
+COLPI_DISPOSIZIONE = 10
+
+colpi_rimasti = COLPI_DISPOSIZIONE
+colpite = 0 
+navi_colpite = 0
+
+plancia_mare = []
+plancia_tiri = []
+
+# Crea la griglia
+def crea_griglia(): 
+    pass
+
+# Disponi le navi 
+def disponi_nave(): 
+    pass
