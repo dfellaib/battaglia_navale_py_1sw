@@ -1,4 +1,4 @@
-print("**** BATTAGLIA NAVALE v 0.1 ****")
+print("**** BATTAGLIA NAVALE v 0.2 ****")
 
 # Init delle variabili
 DIM_GRIGLIA = 5
