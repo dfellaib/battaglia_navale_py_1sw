@@ -60,8 +60,7 @@ disponi_nave(0,0)
 print(disponi_nave(0,0)) # mi aspetto un False
 disponi_nave(1,1)
 disponi_nave(2,3)
-
-disponi_nave(9,9)
+disponi_nave(9,9) # TODO: provare ad invertire i controlli di riga 44
 
 print(plancia_mare)
 print(plancia_tiri)
