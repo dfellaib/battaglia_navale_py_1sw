@@ -31,9 +31,21 @@ def crea_griglia(simbolo):
 
     return griglia
     
-# Disponi le navi 
-def disponi_nave(): 
-    pass
+# Controllo se la coordinata è valida come numero (non distingue se ha già una nave)
+def coordinata_valida(riga, colonna): 
+    if (riga > DIM_GRIGLIA or colonna > DIM_GRIGLIA or riga < 0 or colonna < 0):
+        return False 
+
+def casella_occupata(riga, colonna): 
+    if plancia_mare[riga][colonna] == SIMBOLO_NAVE: 
+            return False # Posizione già occupata
+
+def disponi_nave(riga, colonna): 
+    if not coordinata_valida(riga, colonna) or casella_occupata(riga, colonna):
+        return False
+    else: 
+        plancia_mare[riga][colonna] = SIMBOLO_NAVE
+        return True
 
 # pass lo uso se non ho ancora scritto il codice, è un "placeholder"
 def stampa_griglia(plancia):
@@ -42,6 +54,14 @@ def stampa_griglia(plancia):
 
 plancia_mare = crea_griglia(SIMBOLO_ACQUA)
 plancia_tiri = crea_griglia(SIMBOLO_ACQUA) 
+
+# [TEST - DA CANCELLARE]
+disponi_nave(0,0)
+print(disponi_nave(0,0)) # mi aspetto un False
+disponi_nave(1,1)
+disponi_nave(2,3)
+
+disponi_nave(9,9)
 
 print(plancia_mare)
 print(plancia_tiri)
